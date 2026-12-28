@@ -1,0 +1,5467 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LichAnChay//VN//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lịch Ăn Chay
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VEVENT
+UID:anchay-20260102@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 02/01/2026\nNgày Âm lịch: 14/11/2025 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260103@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 03/01/2026\nNgày Âm lịch: 15/11/2025 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260118@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 18/01/2026\nNgày Âm lịch: 30/11/2025 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260119@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 19/01/2026\nNgày Âm lịch: 01/12/2025 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260201@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:🥬 Ăn chay — 14/12 Âm
+DESCRIPTION:Ngày Dương lịch: 01/02/2026\nNgày Âm lịch: 14/12/2025 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260202@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:🥬 Ăn chay — 15/12 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 02/02/2026\nNgày Âm lịch: 15/12/2025 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260216@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:🥬 Ăn chay — 29/12 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 16/02/2026\nNgày Âm lịch: 29/12/2025 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/12 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/12 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260217@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:🥬 Ăn chay — 01/01 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 17/02/2026\nNgày Âm lịch: 01/01/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260302@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:🥬 Ăn chay — 14/01 Âm
+DESCRIPTION:Ngày Dương lịch: 02/03/2026\nNgày Âm lịch: 14/01/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260303@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:🥬 Ăn chay — 15/01 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 03/03/2026\nNgày Âm lịch: 15/01/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260318@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:🥬 Ăn chay — 30/01 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 18/03/2026\nNgày Âm lịch: 30/01/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/01 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/01 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260319@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:🥬 Ăn chay — 01/02 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 19/03/2026\nNgày Âm lịch: 01/02/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260401@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:🥬 Ăn chay — 14/02 Âm
+DESCRIPTION:Ngày Dương lịch: 01/04/2026\nNgày Âm lịch: 14/02/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260402@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:🥬 Ăn chay — 15/02 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 02/04/2026\nNgày Âm lịch: 15/02/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260416@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:🥬 Ăn chay — 29/02 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 16/04/2026\nNgày Âm lịch: 29/02/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/02 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/02 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260417@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:🥬 Ăn chay — 01/03 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 17/04/2026\nNgày Âm lịch: 01/03/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260430@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:🥬 Ăn chay — 14/03 Âm
+DESCRIPTION:Ngày Dương lịch: 30/04/2026\nNgày Âm lịch: 14/03/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260501@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:🥬 Ăn chay — 15/03 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 01/05/2026\nNgày Âm lịch: 15/03/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260516@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:🥬 Ăn chay — 30/03 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 16/05/2026\nNgày Âm lịch: 30/03/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/03 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/03 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260517@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:🥬 Ăn chay — 01/04 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 17/05/2026\nNgày Âm lịch: 01/04/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260530@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:🥬 Ăn chay — 14/04 Âm
+DESCRIPTION:Ngày Dương lịch: 30/05/2026\nNgày Âm lịch: 14/04/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260531@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:🥬 Ăn chay — 15/04 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 31/05/2026\nNgày Âm lịch: 15/04/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260614@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:🥬 Ăn chay — 29/04 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 14/06/2026\nNgày Âm lịch: 29/04/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/04 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/04 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260615@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 15/06/2026\nNgày Âm lịch: 01/05/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260628@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:🥬 Ăn chay — 14/05 Âm
+DESCRIPTION:Ngày Dương lịch: 28/06/2026\nNgày Âm lịch: 14/05/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260629@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 29/06/2026\nNgày Âm lịch: 15/05/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260713@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:🥬 Ăn chay — 29/05 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 13/07/2026\nNgày Âm lịch: 29/05/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/05 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/05 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260714@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:🥬 Ăn chay — 01/06 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 14/07/2026\nNgày Âm lịch: 01/06/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260727@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:🥬 Ăn chay — 14/06 Âm
+DESCRIPTION:Ngày Dương lịch: 27/07/2026\nNgày Âm lịch: 14/06/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260728@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:🥬 Ăn chay — 15/06 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 28/07/2026\nNgày Âm lịch: 15/06/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260812@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:🥬 Ăn chay — 30/06 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 12/08/2026\nNgày Âm lịch: 30/06/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/06 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/06 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260813@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:🥬 Ăn chay — 01/07 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 13/08/2026\nNgày Âm lịch: 01/07/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260826@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:🥬 Ăn chay — 14/07 Âm
+DESCRIPTION:Ngày Dương lịch: 26/08/2026\nNgày Âm lịch: 14/07/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260827@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:🥬 Ăn chay — 15/07 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 27/08/2026\nNgày Âm lịch: 15/07/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260910@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:🥬 Ăn chay — 29/07 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 10/09/2026\nNgày Âm lịch: 29/07/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/07 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/07 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260911@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:🥬 Ăn chay — 01/08 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 11/09/2026\nNgày Âm lịch: 01/08/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260924@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:🥬 Ăn chay — 14/08 Âm
+DESCRIPTION:Ngày Dương lịch: 24/09/2026\nNgày Âm lịch: 14/08/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20260925@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:🥬 Ăn chay — 15/08 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 25/09/2026\nNgày Âm lịch: 15/08/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261009@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:🥬 Ăn chay — 29/08 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 09/10/2026\nNgày Âm lịch: 29/08/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/08 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/08 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261010@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:🥬 Ăn chay — 01/09 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 10/10/2026\nNgày Âm lịch: 01/09/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261023@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:🥬 Ăn chay — 14/09 Âm
+DESCRIPTION:Ngày Dương lịch: 23/10/2026\nNgày Âm lịch: 14/09/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261024@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:🥬 Ăn chay — 15/09 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 24/10/2026\nNgày Âm lịch: 15/09/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261108@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:🥬 Ăn chay — 30/09 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/11/2026\nNgày Âm lịch: 30/09/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/09 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/09 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261109@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:🥬 Ăn chay — 01/10 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 09/11/2026\nNgày Âm lịch: 01/10/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261122@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:🥬 Ăn chay — 14/10 Âm
+DESCRIPTION:Ngày Dương lịch: 22/11/2026\nNgày Âm lịch: 14/10/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261123@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:🥬 Ăn chay — 15/10 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 23/11/2026\nNgày Âm lịch: 15/10/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261208@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🥬 Ăn chay — 30/10 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/12/2026\nNgày Âm lịch: 30/10/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/10 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/10 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261209@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🥬 Ăn chay — 01/11 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 09/12/2026\nNgày Âm lịch: 01/11/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261222@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 22/12/2026\nNgày Âm lịch: 14/11/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20261223@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 23/12/2026\nNgày Âm lịch: 15/11/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270107@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 07/01/2027\nNgày Âm lịch: 30/11/2026 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270108@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/01/2027\nNgày Âm lịch: 01/12/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270121@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🥬 Ăn chay — 14/12 Âm
+DESCRIPTION:Ngày Dương lịch: 21/01/2027\nNgày Âm lịch: 14/12/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270122@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🥬 Ăn chay — 15/12 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 22/01/2027\nNgày Âm lịch: 15/12/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270205@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🥬 Ăn chay — 29/12 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 05/02/2027\nNgày Âm lịch: 29/12/2026 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/12 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/12 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270206@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🥬 Ăn chay — 01/01 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 06/02/2027\nNgày Âm lịch: 01/01/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270219@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🥬 Ăn chay — 14/01 Âm
+DESCRIPTION:Ngày Dương lịch: 19/02/2027\nNgày Âm lịch: 14/01/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270220@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🥬 Ăn chay — 15/01 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 20/02/2027\nNgày Âm lịch: 15/01/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270307@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:🥬 Ăn chay — 30/01 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 07/03/2027\nNgày Âm lịch: 30/01/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/01 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/01 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270308@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:🥬 Ăn chay — 01/02 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/03/2027\nNgày Âm lịch: 01/02/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270321@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:🥬 Ăn chay — 14/02 Âm
+DESCRIPTION:Ngày Dương lịch: 21/03/2027\nNgày Âm lịch: 14/02/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270322@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:🥬 Ăn chay — 15/02 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 22/03/2027\nNgày Âm lịch: 15/02/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270406@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:🥬 Ăn chay — 30/02 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 06/04/2027\nNgày Âm lịch: 30/02/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/02 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/02 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270407@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🥬 Ăn chay — 01/03 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 07/04/2027\nNgày Âm lịch: 01/03/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270420@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:🥬 Ăn chay — 14/03 Âm
+DESCRIPTION:Ngày Dương lịch: 20/04/2027\nNgày Âm lịch: 14/03/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270421@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🥬 Ăn chay — 15/03 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 21/04/2027\nNgày Âm lịch: 15/03/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270505@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🥬 Ăn chay — 29/03 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 05/05/2027\nNgày Âm lịch: 29/03/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/03 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/03 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270506@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🥬 Ăn chay — 01/04 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 06/05/2027\nNgày Âm lịch: 01/04/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270519@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🥬 Ăn chay — 14/04 Âm
+DESCRIPTION:Ngày Dương lịch: 19/05/2027\nNgày Âm lịch: 14/04/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270520@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🥬 Ăn chay — 15/04 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 20/05/2027\nNgày Âm lịch: 15/04/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270604@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:🥬 Ăn chay — 30/04 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 04/06/2027\nNgày Âm lịch: 30/04/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/04 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/04 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270605@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 05/06/2027\nNgày Âm lịch: 01/05/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270618@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🥬 Ăn chay — 14/05 Âm
+DESCRIPTION:Ngày Dương lịch: 18/06/2027\nNgày Âm lịch: 14/05/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270619@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 19/06/2027\nNgày Âm lịch: 15/05/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270703@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:🥬 Ăn chay — 29/05 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 03/07/2027\nNgày Âm lịch: 29/05/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/05 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/05 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270704@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:🥬 Ăn chay — 01/06 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 04/07/2027\nNgày Âm lịch: 01/06/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270717@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:🥬 Ăn chay — 14/06 Âm
+DESCRIPTION:Ngày Dương lịch: 17/07/2027\nNgày Âm lịch: 14/06/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270718@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:🥬 Ăn chay — 15/06 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 18/07/2027\nNgày Âm lịch: 15/06/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270801@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:🥬 Ăn chay — 29/06 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/08/2027\nNgày Âm lịch: 29/06/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/06 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/06 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270802@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:🥬 Ăn chay — 01/07 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 02/08/2027\nNgày Âm lịch: 01/07/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270815@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:🥬 Ăn chay — 14/07 Âm
+DESCRIPTION:Ngày Dương lịch: 15/08/2027\nNgày Âm lịch: 14/07/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270816@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:🥬 Ăn chay — 15/07 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 16/08/2027\nNgày Âm lịch: 15/07/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270831@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:🥬 Ăn chay — 30/07 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 31/08/2027\nNgày Âm lịch: 30/07/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/07 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/07 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270901@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:🥬 Ăn chay — 01/08 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/09/2027\nNgày Âm lịch: 01/08/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270914@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:🥬 Ăn chay — 14/08 Âm
+DESCRIPTION:Ngày Dương lịch: 14/09/2027\nNgày Âm lịch: 14/08/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270915@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🥬 Ăn chay — 15/08 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 15/09/2027\nNgày Âm lịch: 15/08/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270929@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:🥬 Ăn chay — 29/08 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 29/09/2027\nNgày Âm lịch: 29/08/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/08 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/08 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20270930@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🥬 Ăn chay — 01/09 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 30/09/2027\nNgày Âm lịch: 01/09/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271013@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:🥬 Ăn chay — 14/09 Âm
+DESCRIPTION:Ngày Dương lịch: 13/10/2027\nNgày Âm lịch: 14/09/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271014@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:🥬 Ăn chay — 15/09 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 14/10/2027\nNgày Âm lịch: 15/09/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271028@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:🥬 Ăn chay — 29/09 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 28/10/2027\nNgày Âm lịch: 29/09/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/09 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/09 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271029@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🥬 Ăn chay — 01/10 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 29/10/2027\nNgày Âm lịch: 01/10/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271111@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:🥬 Ăn chay — 14/10 Âm
+DESCRIPTION:Ngày Dương lịch: 11/11/2027\nNgày Âm lịch: 14/10/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271112@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🥬 Ăn chay — 15/10 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 12/11/2027\nNgày Âm lịch: 15/10/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271127@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:🥬 Ăn chay — 30/10 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 27/11/2027\nNgày Âm lịch: 30/10/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/10 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/10 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271128@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:🥬 Ăn chay — 01/11 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 28/11/2027\nNgày Âm lịch: 01/11/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271211@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 11/12/2027\nNgày Âm lịch: 14/11/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271212@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 12/12/2027\nNgày Âm lịch: 15/11/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271227@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 27/12/2027\nNgày Âm lịch: 30/11/2027 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20271228@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 28/12/2027\nNgày Âm lịch: 01/12/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280110@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:🥬 Ăn chay — 14/12 Âm
+DESCRIPTION:Ngày Dương lịch: 10/01/2028\nNgày Âm lịch: 14/12/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280111@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:🥬 Ăn chay — 15/12 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 11/01/2028\nNgày Âm lịch: 15/12/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280125@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:🥬 Ăn chay — 29/12 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/01/2028\nNgày Âm lịch: 29/12/2027 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/12 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/12 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280126@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:🥬 Ăn chay — 01/01 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 26/01/2028\nNgày Âm lịch: 01/01/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280208@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280208
+DTEND;VALUE=DATE:20280209
+SUMMARY:🥬 Ăn chay — 14/01 Âm
+DESCRIPTION:Ngày Dương lịch: 08/02/2028\nNgày Âm lịch: 14/01/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280209@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:🥬 Ăn chay — 15/01 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 09/02/2028\nNgày Âm lịch: 15/01/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280224@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:🥬 Ăn chay — 30/01 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 24/02/2028\nNgày Âm lịch: 30/01/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/01 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/01 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280225@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:🥬 Ăn chay — 01/02 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/02/2028\nNgày Âm lịch: 01/02/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280309@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:🥬 Ăn chay — 14/02 Âm
+DESCRIPTION:Ngày Dương lịch: 09/03/2028\nNgày Âm lịch: 14/02/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280310@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:🥬 Ăn chay — 15/02 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 10/03/2028\nNgày Âm lịch: 15/02/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280325@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280326
+SUMMARY:🥬 Ăn chay — 30/02 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/03/2028\nNgày Âm lịch: 30/02/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/02 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/02 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280326@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+SUMMARY:🥬 Ăn chay — 01/03 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 26/03/2028\nNgày Âm lịch: 01/03/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280408@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+SUMMARY:🥬 Ăn chay — 14/03 Âm
+DESCRIPTION:Ngày Dương lịch: 08/04/2028\nNgày Âm lịch: 14/03/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280409@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:🥬 Ăn chay — 15/03 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 09/04/2028\nNgày Âm lịch: 15/03/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280424@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+SUMMARY:🥬 Ăn chay — 30/03 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 24/04/2028\nNgày Âm lịch: 30/03/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/03 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/03 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280425@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+SUMMARY:🥬 Ăn chay — 01/04 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/04/2028\nNgày Âm lịch: 01/04/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280508@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:🥬 Ăn chay — 14/04 Âm
+DESCRIPTION:Ngày Dương lịch: 08/05/2028\nNgày Âm lịch: 14/04/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280509@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:🥬 Ăn chay — 15/04 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 09/05/2028\nNgày Âm lịch: 15/04/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280523@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280523
+DTEND;VALUE=DATE:20280524
+SUMMARY:🥬 Ăn chay — 29/04 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 23/05/2028\nNgày Âm lịch: 29/04/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/04 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/04 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280524@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 24/05/2028\nNgày Âm lịch: 01/05/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280606@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:🥬 Ăn chay — 14/05 Âm
+DESCRIPTION:Ngày Dương lịch: 06/06/2028\nNgày Âm lịch: 14/05/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280607@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 07/06/2028\nNgày Âm lịch: 15/05/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280622@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280622
+DTEND;VALUE=DATE:20280623
+SUMMARY:🥬 Ăn chay — 30/05 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 22/06/2028\nNgày Âm lịch: 30/05/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/05 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/05 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280623@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280623
+DTEND;VALUE=DATE:20280624
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1) (Nhuận)
+DESCRIPTION:Ngày Dương lịch: 23/06/2028\nNgày Âm lịch: 01/05/2028 
+ (tháng thiếu 29 ngày\, tháng nhuận)\nChu kỳ: Đợt đầu tháng
+  (Trước Mùng 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1) (Nhu
+ ận))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1) (Nhuận))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280706@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:🥬 Ăn chay — 14/05 Âm (Nhuận)
+DESCRIPTION:Ngày Dương lịch: 06/07/2028\nNgày Âm lịch: 14/05/2028 
+ (tháng thiếu 29 ngày\, tháng nhuận)\nChu kỳ: Đợt giữa tháng
+  (14 & 15 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm (Nhuận))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm (Nhu
+ ận))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280707@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280707
+DTEND;VALUE=DATE:20280708
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm) (Nhuận)
+DESCRIPTION:Ngày Dương lịch: 07/07/2028\nNgày Âm lịch: 15/05/2028 
+ (tháng thiếu 29 ngày\, tháng nhuận)\nChu kỳ: Đợt giữa tháng
+  (14 & 15 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm) (Nhuậ
+ n))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ) (Nhuận))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280721@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:🥬 Ăn chay — 29/05 Âm (Trước Mùng 1) (Nhuận)
+DESCRIPTION:Ngày Dương lịch: 21/07/2028\nNgày Âm lịch: 29/05/2028 
+ (tháng thiếu 29 ngày\, tháng nhuận)\nChu kỳ: Đợt đầu tháng
+  (Trước Mùng 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/05 Âm (Trước Mùng
+  1) (Nhuận))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/05 Âm (Trư
+ ớc Mùng 1) (Nhuận))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280722@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:🥬 Ăn chay — 01/06 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 22/07/2028\nNgày Âm lịch: 01/06/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280804@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+SUMMARY:🥬 Ăn chay — 14/06 Âm
+DESCRIPTION:Ngày Dương lịch: 04/08/2028\nNgày Âm lịch: 14/06/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280805@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:🥬 Ăn chay — 15/06 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 05/08/2028\nNgày Âm lịch: 15/06/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280819@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280819
+DTEND;VALUE=DATE:20280820
+SUMMARY:🥬 Ăn chay — 29/06 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 19/08/2028\nNgày Âm lịch: 29/06/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/06 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/06 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280820@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:🥬 Ăn chay — 01/07 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 20/08/2028\nNgày Âm lịch: 01/07/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280902@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280902
+DTEND;VALUE=DATE:20280903
+SUMMARY:🥬 Ăn chay — 14/07 Âm
+DESCRIPTION:Ngày Dương lịch: 02/09/2028\nNgày Âm lịch: 14/07/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280903@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:🥬 Ăn chay — 15/07 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 03/09/2028\nNgày Âm lịch: 15/07/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280918@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:🥬 Ăn chay — 30/07 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 18/09/2028\nNgày Âm lịch: 30/07/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/07 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/07 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20280919@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:🥬 Ăn chay — 01/08 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 19/09/2028\nNgày Âm lịch: 01/08/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281002@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281003
+SUMMARY:🥬 Ăn chay — 14/08 Âm
+DESCRIPTION:Ngày Dương lịch: 02/10/2028\nNgày Âm lịch: 14/08/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281003@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:🥬 Ăn chay — 15/08 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 03/10/2028\nNgày Âm lịch: 15/08/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281017@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:🥬 Ăn chay — 29/08 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 17/10/2028\nNgày Âm lịch: 29/08/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/08 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/08 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281018@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:🥬 Ăn chay — 01/09 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 18/10/2028\nNgày Âm lịch: 01/09/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281031@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:🥬 Ăn chay — 14/09 Âm
+DESCRIPTION:Ngày Dương lịch: 31/10/2028\nNgày Âm lịch: 14/09/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281101@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:🥬 Ăn chay — 15/09 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 01/11/2028\nNgày Âm lịch: 15/09/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281115@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:🥬 Ăn chay — 29/09 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 15/11/2028\nNgày Âm lịch: 29/09/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/09 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/09 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281116@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:🥬 Ăn chay — 01/10 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 16/11/2028\nNgày Âm lịch: 01/10/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281129@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281129
+DTEND;VALUE=DATE:20281130
+SUMMARY:🥬 Ăn chay — 14/10 Âm
+DESCRIPTION:Ngày Dương lịch: 29/11/2028\nNgày Âm lịch: 14/10/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281130@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:🥬 Ăn chay — 15/10 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 30/11/2028\nNgày Âm lịch: 15/10/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281215@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:🥬 Ăn chay — 30/10 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 15/12/2028\nNgày Âm lịch: 30/10/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/10 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/10 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281216@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:🥬 Ăn chay — 01/11 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 16/12/2028\nNgày Âm lịch: 01/11/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281229@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281229
+DTEND;VALUE=DATE:20281230
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 29/12/2028\nNgày Âm lịch: 14/11/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20281230@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 30/12/2028\nNgày Âm lịch: 15/11/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290114@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 14/01/2029\nNgày Âm lịch: 30/11/2028 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290115@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290116
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 15/01/2029\nNgày Âm lịch: 01/12/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290128@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290128
+DTEND;VALUE=DATE:20290129
+SUMMARY:🥬 Ăn chay — 14/12 Âm
+DESCRIPTION:Ngày Dương lịch: 28/01/2029\nNgày Âm lịch: 14/12/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290129@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290130
+SUMMARY:🥬 Ăn chay — 15/12 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 29/01/2029\nNgày Âm lịch: 15/12/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290212@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:🥬 Ăn chay — 29/12 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 12/02/2029\nNgày Âm lịch: 29/12/2028 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/12 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/12 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290213@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:🥬 Ăn chay — 01/01 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 13/02/2029\nNgày Âm lịch: 01/01/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290226@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290226
+DTEND;VALUE=DATE:20290227
+SUMMARY:🥬 Ăn chay — 14/01 Âm
+DESCRIPTION:Ngày Dương lịch: 26/02/2029\nNgày Âm lịch: 14/01/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290227@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:🥬 Ăn chay — 15/01 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 27/02/2029\nNgày Âm lịch: 15/01/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290314@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290314
+DTEND;VALUE=DATE:20290315
+SUMMARY:🥬 Ăn chay — 30/01 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 14/03/2029\nNgày Âm lịch: 30/01/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/01 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/01 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290315@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290315
+DTEND;VALUE=DATE:20290316
+SUMMARY:🥬 Ăn chay — 01/02 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 15/03/2029\nNgày Âm lịch: 01/02/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290328@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290328
+DTEND;VALUE=DATE:20290329
+SUMMARY:🥬 Ăn chay — 14/02 Âm
+DESCRIPTION:Ngày Dương lịch: 28/03/2029\nNgày Âm lịch: 14/02/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290329@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290329
+DTEND;VALUE=DATE:20290330
+SUMMARY:🥬 Ăn chay — 15/02 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 29/03/2029\nNgày Âm lịch: 15/02/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290413@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290414
+SUMMARY:🥬 Ăn chay — 30/02 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 13/04/2029\nNgày Âm lịch: 30/02/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/02 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/02 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290414@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:🥬 Ăn chay — 01/03 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 14/04/2029\nNgày Âm lịch: 01/03/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290427@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290427
+DTEND;VALUE=DATE:20290428
+SUMMARY:🥬 Ăn chay — 14/03 Âm
+DESCRIPTION:Ngày Dương lịch: 27/04/2029\nNgày Âm lịch: 14/03/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290428@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290428
+DTEND;VALUE=DATE:20290429
+SUMMARY:🥬 Ăn chay — 15/03 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 28/04/2029\nNgày Âm lịch: 15/03/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290512@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290512
+DTEND;VALUE=DATE:20290513
+SUMMARY:🥬 Ăn chay — 29/03 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 12/05/2029\nNgày Âm lịch: 29/03/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/03 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/03 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290513@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290513
+DTEND;VALUE=DATE:20290514
+SUMMARY:🥬 Ăn chay — 01/04 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 13/05/2029\nNgày Âm lịch: 01/04/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290526@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290526
+DTEND;VALUE=DATE:20290527
+SUMMARY:🥬 Ăn chay — 14/04 Âm
+DESCRIPTION:Ngày Dương lịch: 26/05/2029\nNgày Âm lịch: 14/04/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290527@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:🥬 Ăn chay — 15/04 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 27/05/2029\nNgày Âm lịch: 15/04/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290611@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290611
+DTEND;VALUE=DATE:20290612
+SUMMARY:🥬 Ăn chay — 30/04 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 11/06/2029\nNgày Âm lịch: 30/04/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/04 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/04 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290612@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290612
+DTEND;VALUE=DATE:20290613
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 12/06/2029\nNgày Âm lịch: 01/05/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290625@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290625
+DTEND;VALUE=DATE:20290626
+SUMMARY:🥬 Ăn chay — 14/05 Âm
+DESCRIPTION:Ngày Dương lịch: 25/06/2029\nNgày Âm lịch: 14/05/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290626@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290626
+DTEND;VALUE=DATE:20290627
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 26/06/2029\nNgày Âm lịch: 15/05/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290710@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290710
+DTEND;VALUE=DATE:20290711
+SUMMARY:🥬 Ăn chay — 29/05 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 10/07/2029\nNgày Âm lịch: 29/05/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/05 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/05 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290711@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290711
+DTEND;VALUE=DATE:20290712
+SUMMARY:🥬 Ăn chay — 01/06 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 11/07/2029\nNgày Âm lịch: 01/06/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290724@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290724
+DTEND;VALUE=DATE:20290725
+SUMMARY:🥬 Ăn chay — 14/06 Âm
+DESCRIPTION:Ngày Dương lịch: 24/07/2029\nNgày Âm lịch: 14/06/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290725@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:🥬 Ăn chay — 15/06 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 25/07/2029\nNgày Âm lịch: 15/06/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290809@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290809
+DTEND;VALUE=DATE:20290810
+SUMMARY:🥬 Ăn chay — 30/06 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 09/08/2029\nNgày Âm lịch: 30/06/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/06 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/06 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290810@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290810
+DTEND;VALUE=DATE:20290811
+SUMMARY:🥬 Ăn chay — 01/07 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 10/08/2029\nNgày Âm lịch: 01/07/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290823@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:🥬 Ăn chay — 14/07 Âm
+DESCRIPTION:Ngày Dương lịch: 23/08/2029\nNgày Âm lịch: 14/07/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290824@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:🥬 Ăn chay — 15/07 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 24/08/2029\nNgày Âm lịch: 15/07/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290907@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:🥬 Ăn chay — 29/07 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 07/09/2029\nNgày Âm lịch: 29/07/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/07 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/07 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290908@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290908
+DTEND;VALUE=DATE:20290909
+SUMMARY:🥬 Ăn chay — 01/08 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/09/2029\nNgày Âm lịch: 01/08/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290921@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290921
+DTEND;VALUE=DATE:20290922
+SUMMARY:🥬 Ăn chay — 14/08 Âm
+DESCRIPTION:Ngày Dương lịch: 21/09/2029\nNgày Âm lịch: 14/08/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20290922@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:🥬 Ăn chay — 15/08 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 22/09/2029\nNgày Âm lịch: 15/08/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291007@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291007
+DTEND;VALUE=DATE:20291008
+SUMMARY:🥬 Ăn chay — 30/08 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 07/10/2029\nNgày Âm lịch: 30/08/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/08 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/08 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291008@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:🥬 Ăn chay — 01/09 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 08/10/2029\nNgày Âm lịch: 01/09/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291021@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291022
+SUMMARY:🥬 Ăn chay — 14/09 Âm
+DESCRIPTION:Ngày Dương lịch: 21/10/2029\nNgày Âm lịch: 14/09/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291022@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291022
+DTEND;VALUE=DATE:20291023
+SUMMARY:🥬 Ăn chay — 15/09 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 22/10/2029\nNgày Âm lịch: 15/09/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291105@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:🥬 Ăn chay — 29/09 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 05/11/2029\nNgày Âm lịch: 29/09/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/09 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/09 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291106@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291106
+DTEND;VALUE=DATE:20291107
+SUMMARY:🥬 Ăn chay — 01/10 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 06/11/2029\nNgày Âm lịch: 01/10/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291119@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291120
+SUMMARY:🥬 Ăn chay — 14/10 Âm
+DESCRIPTION:Ngày Dương lịch: 19/11/2029\nNgày Âm lịch: 14/10/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291120@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:🥬 Ăn chay — 15/10 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 20/11/2029\nNgày Âm lịch: 15/10/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291204@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291204
+DTEND;VALUE=DATE:20291205
+SUMMARY:🥬 Ăn chay — 29/10 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 04/12/2029\nNgày Âm lịch: 29/10/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/10 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/10 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291205@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:🥬 Ăn chay — 01/11 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 05/12/2029\nNgày Âm lịch: 01/11/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291218@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291218
+DTEND;VALUE=DATE:20291219
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 18/12/2029\nNgày Âm lịch: 14/11/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20291219@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20291219
+DTEND;VALUE=DATE:20291220
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 19/12/2029\nNgày Âm lịch: 15/11/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300103@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300103
+DTEND;VALUE=DATE:20300104
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 03/01/2030\nNgày Âm lịch: 30/11/2029 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300104@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300104
+DTEND;VALUE=DATE:20300105
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 04/01/2030\nNgày Âm lịch: 01/12/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300117@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300117
+DTEND;VALUE=DATE:20300118
+SUMMARY:🥬 Ăn chay — 14/12 Âm
+DESCRIPTION:Ngày Dương lịch: 17/01/2030\nNgày Âm lịch: 14/12/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/12 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300118@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300118
+DTEND;VALUE=DATE:20300119
+SUMMARY:🥬 Ăn chay — 15/12 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 18/01/2030\nNgày Âm lịch: 15/12/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/12 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300201@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300202
+SUMMARY:🥬 Ăn chay — 29/12 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/02/2030\nNgày Âm lịch: 29/12/2029 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/12 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/12 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300202@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300202
+DTEND;VALUE=DATE:20300203
+SUMMARY:🥬 Ăn chay — 01/01 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 02/02/2030\nNgày Âm lịch: 01/01/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/01 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300215@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300215
+DTEND;VALUE=DATE:20300216
+SUMMARY:🥬 Ăn chay — 14/01 Âm
+DESCRIPTION:Ngày Dương lịch: 15/02/2030\nNgày Âm lịch: 14/01/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/01 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300216@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300216
+DTEND;VALUE=DATE:20300217
+SUMMARY:🥬 Ăn chay — 15/01 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 16/02/2030\nNgày Âm lịch: 15/01/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/01 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300303@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300303
+DTEND;VALUE=DATE:20300304
+SUMMARY:🥬 Ăn chay — 30/01 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 03/03/2030\nNgày Âm lịch: 30/01/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/01 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/01 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300304@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300304
+DTEND;VALUE=DATE:20300305
+SUMMARY:🥬 Ăn chay — 01/02 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 04/03/2030\nNgày Âm lịch: 01/02/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/02 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300317@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300317
+DTEND;VALUE=DATE:20300318
+SUMMARY:🥬 Ăn chay — 14/02 Âm
+DESCRIPTION:Ngày Dương lịch: 17/03/2030\nNgày Âm lịch: 14/02/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/02 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300318@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300318
+DTEND;VALUE=DATE:20300319
+SUMMARY:🥬 Ăn chay — 15/02 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 18/03/2030\nNgày Âm lịch: 15/02/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/02 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300402@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300402
+DTEND;VALUE=DATE:20300403
+SUMMARY:🥬 Ăn chay — 30/02 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 02/04/2030\nNgày Âm lịch: 30/02/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/02 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/02 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300403@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300403
+DTEND;VALUE=DATE:20300404
+SUMMARY:🥬 Ăn chay — 01/03 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 03/04/2030\nNgày Âm lịch: 01/03/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/03 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300416@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300416
+DTEND;VALUE=DATE:20300417
+SUMMARY:🥬 Ăn chay — 14/03 Âm
+DESCRIPTION:Ngày Dương lịch: 16/04/2030\nNgày Âm lịch: 14/03/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/03 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300417@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300417
+DTEND;VALUE=DATE:20300418
+SUMMARY:🥬 Ăn chay — 15/03 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 17/04/2030\nNgày Âm lịch: 15/03/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/03 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300501@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+SUMMARY:🥬 Ăn chay — 29/03 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/05/2030\nNgày Âm lịch: 29/03/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/03 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/03 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300502@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300502
+DTEND;VALUE=DATE:20300503
+SUMMARY:🥬 Ăn chay — 01/04 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 02/05/2030\nNgày Âm lịch: 01/04/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/04 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300515@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300515
+DTEND;VALUE=DATE:20300516
+SUMMARY:🥬 Ăn chay — 14/04 Âm
+DESCRIPTION:Ngày Dương lịch: 15/05/2030\nNgày Âm lịch: 14/04/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/04 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300516@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300516
+DTEND;VALUE=DATE:20300517
+SUMMARY:🥬 Ăn chay — 15/04 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 16/05/2030\nNgày Âm lịch: 15/04/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/04 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300531@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300531
+DTEND;VALUE=DATE:20300601
+SUMMARY:🥬 Ăn chay — 30/04 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 31/05/2030\nNgày Âm lịch: 30/04/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/04 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/04 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300601@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300601
+DTEND;VALUE=DATE:20300602
+SUMMARY:🥬 Ăn chay — 01/05 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/06/2030\nNgày Âm lịch: 01/05/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/05 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300614@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300614
+DTEND;VALUE=DATE:20300615
+SUMMARY:🥬 Ăn chay — 14/05 Âm
+DESCRIPTION:Ngày Dương lịch: 14/06/2030\nNgày Âm lịch: 14/05/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/05 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300615@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300615
+DTEND;VALUE=DATE:20300616
+SUMMARY:🥬 Ăn chay — 15/05 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 15/06/2030\nNgày Âm lịch: 15/05/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/05 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300630@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300630
+DTEND;VALUE=DATE:20300701
+SUMMARY:🥬 Ăn chay — 30/05 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 30/06/2030\nNgày Âm lịch: 30/05/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/05 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/05 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300701@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300702
+SUMMARY:🥬 Ăn chay — 01/06 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 01/07/2030\nNgày Âm lịch: 01/06/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/06 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300714@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300714
+DTEND;VALUE=DATE:20300715
+SUMMARY:🥬 Ăn chay — 14/06 Âm
+DESCRIPTION:Ngày Dương lịch: 14/07/2030\nNgày Âm lịch: 14/06/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/06 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300715@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300715
+DTEND;VALUE=DATE:20300716
+SUMMARY:🥬 Ăn chay — 15/06 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 15/07/2030\nNgày Âm lịch: 15/06/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/06 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300729@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300729
+DTEND;VALUE=DATE:20300730
+SUMMARY:🥬 Ăn chay — 29/06 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 29/07/2030\nNgày Âm lịch: 29/06/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/06 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/06 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300730@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300730
+DTEND;VALUE=DATE:20300731
+SUMMARY:🥬 Ăn chay — 01/07 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 30/07/2030\nNgày Âm lịch: 01/07/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/07 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300812@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300812
+DTEND;VALUE=DATE:20300813
+SUMMARY:🥬 Ăn chay — 14/07 Âm
+DESCRIPTION:Ngày Dương lịch: 12/08/2030\nNgày Âm lịch: 14/07/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/07 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300813@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:🥬 Ăn chay — 15/07 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 13/08/2030\nNgày Âm lịch: 15/07/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/07 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300828@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300828
+DTEND;VALUE=DATE:20300829
+SUMMARY:🥬 Ăn chay — 30/07 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 28/08/2030\nNgày Âm lịch: 30/07/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/07 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/07 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300829@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300829
+DTEND;VALUE=DATE:20300830
+SUMMARY:🥬 Ăn chay — 01/08 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 29/08/2030\nNgày Âm lịch: 01/08/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/08 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300911@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300911
+DTEND;VALUE=DATE:20300912
+SUMMARY:🥬 Ăn chay — 14/08 Âm
+DESCRIPTION:Ngày Dương lịch: 11/09/2030\nNgày Âm lịch: 14/08/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/08 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300912@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300912
+DTEND;VALUE=DATE:20300913
+SUMMARY:🥬 Ăn chay — 15/08 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 12/09/2030\nNgày Âm lịch: 15/08/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/08 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300926@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300926
+DTEND;VALUE=DATE:20300927
+SUMMARY:🥬 Ăn chay — 29/08 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 26/09/2030\nNgày Âm lịch: 29/08/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/08 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/08 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20300927@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20300927
+DTEND;VALUE=DATE:20300928
+SUMMARY:🥬 Ăn chay — 01/09 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 27/09/2030\nNgày Âm lịch: 01/09/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/09 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301010@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301010
+DTEND;VALUE=DATE:20301011
+SUMMARY:🥬 Ăn chay — 14/09 Âm
+DESCRIPTION:Ngày Dương lịch: 10/10/2030\nNgày Âm lịch: 14/09/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/09 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301011@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301011
+DTEND;VALUE=DATE:20301012
+SUMMARY:🥬 Ăn chay — 15/09 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 11/10/2030\nNgày Âm lịch: 15/09/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/09 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301026@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301026
+DTEND;VALUE=DATE:20301027
+SUMMARY:🥬 Ăn chay — 30/09 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 26/10/2030\nNgày Âm lịch: 30/09/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/09 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/09 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301027@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301027
+DTEND;VALUE=DATE:20301028
+SUMMARY:🥬 Ăn chay — 01/10 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 27/10/2030\nNgày Âm lịch: 01/10/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/10 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301109@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301109
+DTEND;VALUE=DATE:20301110
+SUMMARY:🥬 Ăn chay — 14/10 Âm
+DESCRIPTION:Ngày Dương lịch: 09/11/2030\nNgày Âm lịch: 14/10/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/10 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301110@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301110
+DTEND;VALUE=DATE:20301111
+SUMMARY:🥬 Ăn chay — 15/10 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 10/11/2030\nNgày Âm lịch: 15/10/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm l
+ ịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/10 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301124@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301124
+DTEND;VALUE=DATE:20301125
+SUMMARY:🥬 Ăn chay — 29/10 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 24/11/2030\nNgày Âm lịch: 29/10/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 29/10 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 29/10 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301125@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301125
+DTEND;VALUE=DATE:20301126
+SUMMARY:🥬 Ăn chay — 01/11 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/11/2030\nNgày Âm lịch: 01/11/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/11 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301208@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301208
+DTEND;VALUE=DATE:20301209
+SUMMARY:🥬 Ăn chay — 14/11 Âm
+DESCRIPTION:Ngày Dương lịch: 08/12/2030\nNgày Âm lịch: 14/11/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 14/11 Âm)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301209@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301209
+DTEND;VALUE=DATE:20301210
+SUMMARY:🥬 Ăn chay — 15/11 Âm (Rằm)
+DESCRIPTION:Ngày Dương lịch: 09/12/2030\nNgày Âm lịch: 15/11/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt giữa tháng (14 & 15 Âm lịc
+ h)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 15/11 Âm (Rằm
+ ))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301224@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
+SUMMARY:🥬 Ăn chay — 30/11 Âm (Trước Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 24/12/2030\nNgày Âm lịch: 30/11/2030 
+ (tháng đủ 30 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 1 
+ & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 30/11 Âm (Trước Mùng
+  1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 30/11 Âm (Trư
+ ớc Mùng 1))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anchay-20301225@lichanchay.vn
+DTSTAMP:20261228T144807Z
+DTSTART;VALUE=DATE:20301225
+DTEND;VALUE=DATE:20301226
+SUMMARY:🥬 Ăn chay — 01/12 Âm (Mùng 1)
+DESCRIPTION:Ngày Dương lịch: 25/12/2030\nNgày Âm lịch: 01/12/2030 
+ (tháng thiếu 29 ngày)\nChu kỳ: Đợt đầu tháng (Trước Mùng 
+ 1 & Mùng 1 Âm lịch)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:Ngày mai ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng 1))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT7H
+DESCRIPTION:Hôm nay là ngày ăn chay (🥬 Ăn chay — 01/12 Âm (Mùng
+  1))
+END:VALARM
+END:VEVENT
+END:VCALENDAR
